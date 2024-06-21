@@ -13,6 +13,15 @@
 - 下記サイトよりインストールする
     - https://www.google.com/intl/ja_jp/chrome/dr/download/?brand=SLLM&ds_kid=43700078506124258&gad_source=1&gclid=CjwKCAjwps-zBhAiEiwALwsVYROvFkPRjg6X7A2BExAFbgSIR80NBxKDZuxvdGA_GEUTRkZG1771NRoCRWEQAvD_BwE&gclsrc=aw.ds
 
+# WSL2のインストール
+- 下記サイト等を参考にインストール
+    - [https://learn.microsoft.com/ja-jp/windows/wsl/install](https://learn.microsoft.com/ja-jp/windows/wsl/install)
+- 動作確認済み環境がUbuntu22.04LTSであるため，下記のようにディストーションを指定する事を推奨
+    - コマンドプロンプトで実行する
+    ```
+    wsl --install -d Ubuntu-22.04
+    ```
+
 # ドライバのインストール
 - Zadigダウンロードサイトからインストーラをダウンロード
     - https://zadig.akeo.ie/
