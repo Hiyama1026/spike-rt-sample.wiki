@@ -1,4 +1,6 @@
 # 目次
+- [Chromeをインストール](https://github.com/Hiyama1026/spike-rt-sample/wiki/spike%E2%80%90rt%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AE%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99#chrome%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+- [WSL2をインストール(Windows PCの場合)](https://github.com/Hiyama1026/spike-rt-sample/wiki/spike%E2%80%90rt%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AE%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99#wsl2%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%ABwindows-pc%E3%81%AE%E5%A0%B4%E5%90%88)
 - [ドライバのインストール](https://github.com/Hiyama1026/spike-rt-sample/wiki/spike%E2%80%90rt%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AE%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99#%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 - [シリアル接続の準備](https://github.com/Hiyama1026/spike-rt-sample/wiki/spike%E2%80%90rt%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AE%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99#%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E6%8E%A5%E7%B6%9A%E3%81%AE%E6%BA%96%E5%82%99)
     - 1．Windows + TeraTermでシリアル接続
