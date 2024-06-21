@@ -14,9 +14,9 @@
     - https://www.google.com/intl/ja_jp/chrome/dr/download/?brand=SLLM&ds_kid=43700078506124258&gad_source=1&gclid=CjwKCAjwps-zBhAiEiwALwsVYROvFkPRjg6X7A2BExAFbgSIR80NBxKDZuxvdGA_GEUTRkZG1771NRoCRWEQAvD_BwE&gclsrc=aw.ds
 
 # ドライバのインストール
-- Zadigダウンロードサイトからインストーラをインストール
+- Zadigダウンロードサイトからインストーラをダウンロード
     - https://zadig.akeo.ie/
-    - Download欄からインストール
+    - Download欄からダウンロード
 - zadig-◯.◯.exeを実行
 - HubをDFUモードにしてPCに接続する
 - インストーラのツールバーのOptionsでList All Devicesにチェックをつける
