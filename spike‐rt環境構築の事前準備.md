@@ -27,7 +27,7 @@
 - spike-rt（Hub）のシリアルを出力するための環境を構築
 - WSL向けの方法とUbuntu向けの方法を紹介
     - WSL2で開発を行う方は「[1．Windows + TeraTermでシリアル接続](https://github.com/Hiyama1026/spike-rt-sample/wiki/%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99#windows--teraterm%E3%81%A7%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E6%8E%A5%E7%B6%9A)」を参考にする
-    - Ubuntu PC(ネイティブ)上で開発を行う方は「[2．Ubuntu + minicomでシリアル接続]()」を参考にする
+    - Ubuntu PC(ネイティブ)上で開発を行う方は「[2．Ubuntu + minicomでシリアル接続](https://github.com/Hiyama1026/spike-rt-sample/wiki/spike%E2%80%90rt%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AE%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99#2ubuntu--minicom%E3%81%A7%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E6%8E%A5%E7%B6%9A)」を参考にする
 
 ## 1．Windows + TeraTermでシリアル接続
 - TeraTermのダウンロードサイト(GitHub)からインストーラ（teraterm-◯.◯.exe）
