@@ -56,6 +56,23 @@
     ```
     make deploy-lin
     ```
-
-
-
+## WSL2で書き込みに時間がかかる場合の対処方法
+### 概要
+- 環境によってはWSL2でバイナリを書き込むときに時間がかかる場合がある
+    - 書き込みが開始されるまでに20秒程度かかる場合は，これに該当
+    - ToDo 画像
+### 手順
+- Windows側フォルダにワークスペースを作成
+    ```
+    mkdir /mnt/c/dfu_ws
+    ```
+- dfu-util-0.11-binariesをワークスペースにコピー
+    ```
+    cd ~/spike-rt
+    cp -r dfu-util-0.11-binaries /mnt/c/dfu_ws/
+    ```
+- サンプルのビルドと書き込み
+    ```
+    cd spike-rt-sample/API-sample/button1/
+    make deploy-esc        # 書き込みの遅延をエスケープ
+    ```
