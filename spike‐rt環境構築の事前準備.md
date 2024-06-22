@@ -33,6 +33,10 @@
 - インストーラのツールバーのOptionsでList All Devicesにチェックをつける
 - デバイス選択欄（プルダウンメニュー）で``LEGO Technic Hub in DFU Mode``を選択
 - Driverで``WinUSB``を選択し，Install Driverをクリック
+#### 補足
+- DFUモードとは
+    - ファームウェアの書き込みを可能にするモード
+    - SPIKE-RTのプログラムの書き込み時にもHubをDFUモードにする必要がある
 
 # シリアル接続の準備
 - spike-rt（Hub）のシリアルを出力するための環境を構築
