@@ -74,5 +74,6 @@
 - サンプルのビルドと書き込み
     ```
     cd spike-rt-sample/API-sample/button1/
+    make
     make deploy-esc        # 書き込みの遅延をエスケープ
     ```
