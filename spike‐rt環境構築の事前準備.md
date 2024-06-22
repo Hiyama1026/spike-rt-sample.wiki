@@ -8,7 +8,7 @@
 
 # 参考
 - 事前準備の方法は，spike-rt環境構築方法の紹介動画でも扱っている
-    - 参考
+    - Youtube：https://www.youtube.com/watch?v=XJ7rltuf3Jc
 
 # Chromeのインストール
 - Bluetooth通信に必要
