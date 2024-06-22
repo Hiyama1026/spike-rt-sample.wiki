@@ -25,7 +25,7 @@
     ```
 
 # ドライバのインストール
-- WSL2のみ実施
+- Ubuntu PCの場合は不要
 - Zadigダウンロードサイトからインストーラをダウンロード
     - https://zadig.akeo.ie/
     - Download欄からダウンロード
