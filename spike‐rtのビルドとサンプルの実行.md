@@ -4,7 +4,7 @@
 
 # 参考
 - spike-rt環境構築方法の紹介動画でも扱っている(WSL2環境)
-    - 参考
+    - Youtube：https://www.youtube.com/watch?v=XJ7rltuf3Jc
 
 # spike-rtのビルド
 - WSL2を起動する
