@@ -18,7 +18,7 @@
 # WSL2のインストール(Windows PCの場合)
 - 下記サイト等を参考にインストール
     - [https://learn.microsoft.com/ja-jp/windows/wsl/install](https://learn.microsoft.com/ja-jp/windows/wsl/install)
-- 動作確認済み環境がUbuntu22.04LTSであるため，下記のようにディストーションを指定する事を推奨
+- 動作確認済み環境がUbuntu22.04LTSであるため，下記のようにディストリビューションを指定する事を推奨
     - コマンドプロンプトで実行する
     ```
     wsl --install -d Ubuntu-22.04
